@@ -1,0 +1,33 @@
+h1:hover{
+	box-shadow:  0 0 9px 1px red;
+}
+
+h2{
+color:DarkGoldenrod;
+
+}
+
+caption{
+	border:2px solid Violet;
+	color:blue;
+	
+}
+
+th{
+	background-color:pink;
+}
+
+td{
+	color:MidnightBlue;
+	background-color:SeaShell;
+}
+
+img{
+	border: 1px solid blue;
+	padding: 5px;
+	border-radius:8px;
+}
+
+img:hover{
+	box-shadow:  0 0 10px 1px Blue;
+}
